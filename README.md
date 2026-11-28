@@ -19,13 +19,13 @@ Estudo Ciências e Tecnologia com ênfase em Tecnologia da Computação na Unive
 <div align="center">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,django,docker,git,postgres,html,css" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,docker,git,html,css" alt="Tecnologias" />
 </p>
 
 <br><br>
-`Python` · `JavaScript` · `TypeScript` · `C` · `C++` · `VHDL` · `HTML` · `CSS`
+`Python` · `JavaScript` · `TypeScript` · `C` · `C++` · `HTML` · `CSS`
 
-`LangChain` · `PyTorch` · `Streamlit` · `Pandas` · `Django` · `React` · `Docker` · `PostgreSQL` · `Git`
+`LangChain` · `Streamlit` · `Pandas` · `Docker` · `Git`
 </div>
 
 
