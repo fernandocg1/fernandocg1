@@ -23,7 +23,7 @@ Estudo Ciências e Tecnologia com ênfase em Tecnologia da Computação na Unive
 </p>
 
 <br><br>
-`Python` · `JavaScript` · `TypeScript` · `C` · `C++` · `HTML` · `CSS`
+`Python` · `JavaScript` · `C` · `C++` · `HTML` · `CSS`
 
 `LangChain` · `Streamlit` · `Pandas` · `Docker` · `Git`
 </div>
